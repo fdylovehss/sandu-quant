@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.env*
+/data/
+/日报/
+/最新结果.json
+/每日选股.html
+/每日设置.json
